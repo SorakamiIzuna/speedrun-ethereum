@@ -16,12 +16,13 @@ contract CrowdFund {
     //////////////////////
 
     FundingRecipient public fundingRecipient;
+    mapping(address => uint256) public balances;
 
     ////////////////
     /// Events /////
     ////////////////
 
-    // Events go here...
+    event Contribution(address, uint256);
 
     ///////////////////
     /// Modifiers /////
