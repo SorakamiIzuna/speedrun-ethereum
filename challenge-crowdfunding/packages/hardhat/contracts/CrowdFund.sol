@@ -75,13 +75,18 @@ contract CrowdFund {
         }
     }
 
-    receive() external payable {}
+    receive() external payable {
+        contribute();
+    }
 
     ////////////////////////
     /// View Functions /////
     ////////////////////////
 
     function timeLeft() public view returns (uint256) {
-        return 0;
+        if (block.timestamp >= deadline) {
+            return 0;
+        }
+        return deadline - block.timestamp;
     }
 }
