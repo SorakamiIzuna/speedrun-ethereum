@@ -1,4 +1,4 @@
-
+import { Space_Grotesk } from "next/font/google";
 import "@rainbow-me/rainbowkit/styles.css";
 import "@scaffold-ui/components/styles.css";
 import { ThemeProvider } from "next-themes";
@@ -6,17 +6,14 @@ import { ScaffoldEthAppWithProviders } from "~~/components/ScaffoldEthAppWithPro
 import "~~/styles/globals.css";
 import { getMetadata } from "~~/utils/scaffold-eth/getMetadata";
 
-import { Space_Grotesk } from "next/font/google";
-
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-space-grotesk",
 });
 
-
 export const metadata = getMetadata({
-  title: 'Crowdfunding | Speedrun Ethereum',
-  description: 'Built with 🏗 Scaffold-ETH 2'
+  title: "Crowdfunding | Speedrun Ethereum",
+  description: "Built with 🏗 Scaffold-ETH 2",
 });
 
 const ScaffoldEthApp = ({ children }: { children: React.ReactNode }) => {

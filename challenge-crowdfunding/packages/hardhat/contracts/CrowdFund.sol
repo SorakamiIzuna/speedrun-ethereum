@@ -43,21 +43,13 @@ contract CrowdFund {
     /// Functions /////
     ///////////////////
 
-    function contribute() public payable {
-        
-    }
+    function contribute() public payable {}
 
-    function withdraw() public {
-        
-    }
+    function withdraw() public {}
 
-    function execute() public {
-        
-    }
+    function execute() public {}
 
-    receive() external payable {
-        
-    }
+    receive() external payable {}
 
     ////////////////////////
     /// View Functions /////
