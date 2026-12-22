@@ -386,7 +386,7 @@ const deployedContracts = {
       deployedOnBlock: 12386874,
     },
     RiggedRoll: {
-      address: "0x7822bb989f5324bc88b482b5d69411a141d855b3",
+      address: "0x164c62f032396d7743ceea326d52a33f0f111c3c",
       abi: [
         {
           inputs: [
@@ -488,7 +488,7 @@ const deployedContracts = {
           name: "diceGame",
           outputs: [
             {
-              internalType: "contract DiceGame",
+              internalType: "contract IDiceGame",
               name: "",
               type: "address",
             },
@@ -564,7 +564,7 @@ const deployedContracts = {
         renounceOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
         transferOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
       },
-      deployedOnBlock: 12386961,
+      deployedOnBlock: 12387122,
     },
   },
 } as const;

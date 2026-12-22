@@ -2,8 +2,13 @@ pragma solidity >=0.8.0 <0.9.0; //Do not change the solidity version as it negat
 //SPDX-License-Identifier: MIT
 
 import "hardhat/console.sol";
-import "./DiceGame.sol";
 import "@openzeppelin/contracts/access/Ownable.sol";
+
+interface IDiceGame {
+    function nonce() external view returns (uint256);
+
+    function rollTheDice() external payable;
+}
 
 contract RiggedRoll is Ownable {
     /////////////////
@@ -18,14 +23,14 @@ contract RiggedRoll is Ownable {
     /// State Variables //
     //////////////////////
 
-    DiceGame public diceGame;
+    IDiceGame public diceGame;
 
     ///////////////////
     /// Constructor ///
     ///////////////////
 
     constructor(address payable diceGameAddress) Ownable(msg.sender) {
-        diceGame = DiceGame(diceGameAddress);
+        diceGame = IDiceGame(diceGameAddress);
     }
 
     ///////////////////
